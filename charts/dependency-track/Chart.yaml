@@ -1,8 +1,8 @@
 apiVersion: v2
 name: dependency-track
-version: 2.10.0
+version: 2.11.0
 type: application
-appVersion: 5.2.2
+appVersion: 5.2.3
 kubeVersion: ">=1.27.0-0"
 description: |-
   Dependency-Track is an intelligent Component Analysis platform

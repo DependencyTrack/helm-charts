@@ -10,6 +10,34 @@ entries:
         - name: Dependency-Track release notes
           url: https://github.com/DependencyTrack/dependency-track/releases
     apiVersion: v2
+    appVersion: 5.2.3
+    created: "2026-12-09T22:34:03.210065805Z"
+    description: Dependency-Track is an intelligent Component Analysis platform that
+      allows organizations to identify and reduce risk in the software supply chain.
+    digest: a60fdb77d4d47f5f7507afc7034dc4be74dec96b904887d7acabbf5999ba4175
+    home: https://github.com/DependencyTrack/dependency-track
+    icon: https://avatars.githubusercontent.com/u/40258585
+    kubeVersion: '>=1.27.0-0'
+    maintainers:
+    - email: nscuro@protonmail.com
+      name: nscuro
+      url: https://github.com/nscuro
+    name: dependency-track
+    sources:
+    - https://github.com/DependencyTrack/helm-charts/tree/main/charts/dependency-track
+    type: application
+    urls:
+    - https://github.com/DependencyTrack/helm-charts/releases/download/dependency-track-2.11.0/dependency-track-2.11.0.tgz
+    version: 2.11.0
+  - annotations:
+      artifacthub.io/links: |
+        - name: Upgrade guide
+          url: https://dependencytrack.github.io/docs/next/guides/upgrading/
+        - name: Chart upgrade notes
+          url: https://github.com/DependencyTrack/helm-charts/blob/main/charts/dependency-track/UPGRADING.md
+        - name: Dependency-Track release notes
+          url: https://github.com/DependencyTrack/dependency-track/releases
+    apiVersion: v2
     appVersion: 5.2.2
     created: "2026-11-19T11:16:13.751425113Z"
     description: Dependency-Track is an intelligent Component Analysis platform that
@@ -2297,4 +2325,4 @@ entries:
     urls:
     - https://github.com/DependencyTrack/helm-charts/releases/download/hyades-0.2.0/hyades-0.2.0.tgz
     version: 0.2.0
-generated: "2026-11-19T11:16:13.751615699Z"
+generated: "2026-12-09T22:34:03.210315631Z"

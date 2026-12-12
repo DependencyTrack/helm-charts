@@ -375,6 +375,23 @@ entries:
     version: 2.0.0-rc.1
   - apiVersion: v2
     appVersion: 4.14.8
+    created: "2026-12-12T16:58:19.690516007Z"
+    deprecated: true
+    description: 'DEPRECATED: Dependency-Track v4 reached end-of-life in December
+      2026. Version 1 of this chart is discontinued in favor of version 2, which deploys
+      Dependency-Track v5.  Migration guide: https://github.com/DependencyTrack/helm-charts/blob/main/charts/dependency-track/UPGRADING.md'
+    digest: 28e23bc548c2f1bea82f22ddcac78c0f406473ea766144eeea774286a1ebfab4
+    home: https://github.com/DependencyTrack/dependency-track
+    icon: https://avatars.githubusercontent.com/u/40258585
+    name: dependency-track
+    sources:
+    - https://github.com/DependencyTrack/helm-charts/tree/main/charts/dependency-track
+    type: application
+    urls:
+    - https://github.com/DependencyTrack/helm-charts/releases/download/dependency-track-1.10.0/dependency-track-1.10.0.tgz
+    version: 1.10.0
+  - apiVersion: v2
+    appVersion: 4.14.8
     created: "2026-12-09T22:39:30.881327189Z"
     description: Dependency-Track is an intelligent Component Analysis platform that
       allows organizations to identify and reduce risk in the software supply chain.
@@ -2344,4 +2361,4 @@ entries:
     urls:
     - https://github.com/DependencyTrack/helm-charts/releases/download/hyades-0.2.0/hyades-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-09T22:39:30.88157159Z"
+generated: "2026-12-12T16:58:19.692319658Z"

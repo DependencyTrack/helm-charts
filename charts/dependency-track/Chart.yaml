@@ -1,16 +1,16 @@
 apiVersion: v2
 name: dependency-track
-version: 1.9.0
+version: 1.10.0
 type: application
 appVersion: 4.14.8
+deprecated: true
 description: |-
-  Dependency-Track is an intelligent Component Analysis platform
-  that allows organizations to identify and reduce risk in the software supply chain.
+  DEPRECATED: Dependency-Track v4 reached end-of-life in December 2026.
+  Version 1 of this chart is discontinued in favor of version 2, which deploys Dependency-Track v5.
+
+  Migration guide:
+  https://github.com/DependencyTrack/helm-charts/blob/main/charts/dependency-track/UPGRADING.md
 home: https://github.com/DependencyTrack/dependency-track
 sources:
   - https://github.com/DependencyTrack/helm-charts/tree/main/charts/dependency-track
 icon: https://avatars.githubusercontent.com/u/40258585
-maintainers:
-  - name: nscuro
-    email: nscuro@protonmail.com
-    url: https://github.com/nscuro

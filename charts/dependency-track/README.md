@@ -1,17 +1,16 @@
 # dependency-track
 
-![Version: 1.9.0](https://img.shields.io/badge/Version-1.9.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 4.14.8](https://img.shields.io/badge/AppVersion-4.14.8-informational?style=flat-square)
+> **:exclamation: This Helm Chart is deprecated!**
 
-Dependency-Track is an intelligent Component Analysis platform
-that allows organizations to identify and reduce risk in the software supply chain.
+![Version: 1.10.0](https://img.shields.io/badge/Version-1.10.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 4.14.8](https://img.shields.io/badge/AppVersion-4.14.8-informational?style=flat-square)
+
+DEPRECATED: Dependency-Track v4 reached end-of-life in December 2026.
+Version 1 of this chart is discontinued in favor of version 2, which deploys Dependency-Track v5.
+
+Migration guide:
+https://github.com/DependencyTrack/helm-charts/blob/main/charts/dependency-track/UPGRADING.md
 
 **Homepage:** <https://github.com/DependencyTrack/dependency-track>
-
-## Maintainers
-
-| Name | Email | Url |
-| ---- | ------ | --- |
-| nscuro | <nscuro@protonmail.com> | <https://github.com/nscuro> |
 
 ## Source Code
 

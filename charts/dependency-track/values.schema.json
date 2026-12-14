@@ -824,6 +824,18 @@
         },
         "labels": {
           "type": "object"
+        },
+        "relabelings": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "metricRelabelings": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
         }
       }
     },

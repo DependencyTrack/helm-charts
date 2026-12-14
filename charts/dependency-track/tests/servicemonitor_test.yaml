@@ -40,3 +40,32 @@ tests:
       - equal:
           path: spec.podTargetLabels[0]
           value: dependencytrack.io/role
+      - notExists:
+          path: spec.endpoints[0].relabelings
+      - notExists:
+          path: spec.endpoints[0].metricRelabelings
+
+  - it: ServiceMonitor renders relabelings and metricRelabelings
+    set:
+      apiServer.serviceMonitor.enabled: true
+      apiServer.serviceMonitor.relabelings:
+        - sourceLabels: [__meta_kubernetes_pod_node_name]
+          targetLabel: node
+          action: replace
+      apiServer.serviceMonitor.metricRelabelings:
+        - sourceLabels: [__name__]
+          regex: jvm_.*
+          action: drop
+    asserts:
+      - equal:
+          path: spec.endpoints[0].relabelings
+          value:
+            - sourceLabels: [__meta_kubernetes_pod_node_name]
+              targetLabel: node
+              action: replace
+      - equal:
+          path: spec.endpoints[0].metricRelabelings
+          value:
+            - sourceLabels: [__name__]
+              regex: jvm_.*
+              action: drop

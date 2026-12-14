@@ -1,6 +1,6 @@
 apiVersion: v2
 name: dependency-track
-version: 2.11.0
+version: 2.12.0
 type: application
 appVersion: 5.2.3
 kubeVersion: ">=1.27.0-0"

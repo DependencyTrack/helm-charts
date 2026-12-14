@@ -174,7 +174,9 @@ Do note however:
 | apiServer.service.type | string | `"ClusterIP"` |  |
 | apiServer.serviceMonitor.enabled | bool | `false` | Whether to create a Prometheus Operator ServiceMonitor scraping the management port. |
 | apiServer.serviceMonitor.labels | object | `{}` |  |
+| apiServer.serviceMonitor.metricRelabelings | list | `[]` | Relabeling rules applied to samples after scraping, before ingestion. |
 | apiServer.serviceMonitor.namespace | string | `"monitoring"` | Namespace for the ServiceMonitor. Set it where your Prometheus selects ServiceMonitors. |
+| apiServer.serviceMonitor.relabelings | list | `[]` | Relabeling rules applied to targets before scraping. See https://prometheus-operator.dev/docs/api-reference/api/#monitoring.coreos.com/v1.RelabelConfig |
 | apiServer.serviceMonitor.scrapeInterval | string | `"60s"` |  |
 | apiServer.serviceMonitor.scrapeTimeout | string | `"30s"` |  |
 | apiServer.topology | string | `"monolith"` | The topology to deploy. Possible choices are `monolith` (single `Deployment`), or `split` (separate `web` and `worker` `Deployment`s, individually scalable). In the `monolith` topology, `web` values configure the single `Deployment`. |

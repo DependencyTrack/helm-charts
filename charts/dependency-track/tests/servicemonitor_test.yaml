@@ -69,3 +69,11 @@ tests:
             - sourceLabels: [__name__]
               regex: jvm_.*
               action: drop
+
+  - it: ServiceMonitor rejects relabelings that are not a list
+    set:
+      apiServer.serviceMonitor.enabled: true
+      apiServer.serviceMonitor.relabelings:
+        targetLabel: node
+    asserts:
+      - failedTemplate: {}

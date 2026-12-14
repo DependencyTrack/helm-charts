@@ -217,6 +217,11 @@ apiServer:
     scrapeInterval: 60s
     scrapeTimeout: 30s
     labels: {}
+    # -- Relabeling rules applied to targets before scraping.
+    # See https://prometheus-operator.dev/docs/api-reference/api/#monitoring.coreos.com/v1.RelabelConfig
+    relabelings: []
+    # -- Relabeling rules applied to samples after scraping, before ingestion.
+    metricRelabelings: []
 
   probes:
     # -- Startup probe timing. The budget covers schema migrations on first
